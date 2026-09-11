@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  postgres-db:
+    image: postgres:latest
+    container_name: AccountShield
+    environment:
+      POSTGRES_USER: mirsaleh
+      POSTGRES_PASSWORD: abasovmirsaleh123
+      POSTGRES_DB: accountshield
+    ports:
+      - "1234:5432"
+
+
